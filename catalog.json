@@ -12,15 +12,15 @@
     "category": "Пространство"
   },
   {
-    "id": "library",
+    "id": "second_spot",
     "name": "аппартаменты кордесников",
-    "sensor_location": "test_room",
-    "description": "Место, чтобы сосредоточиться на главном: подготовиться к занятиям, почитать или поработать над своим проектом.",
+    "sensor_location": "second_room",
+    "description": "Пространство для учёбы и работы.",
     "photo": "assets/space-0.jpg",
     "building": "",
     "floor": null,
     "capacity": 16,
-    "occupancy_enabled": true,
+    "occupancy_enabled": true
     "category": "Пространство"
   }
 ]
