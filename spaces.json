@@ -9,5 +9,16 @@
     "floor": null,
     "capacity": 16,
     "occupancy_enabled": true
+  },
+  {
+    "id": "second_spot",
+    "name": "аппартаменты кордесников",
+    "sensor_location": "second_room",
+    "description": "Пространство для учёбы и работы.",
+    "photo": "assets/space-0.jpg",
+    "building": "",
+    "floor": null,
+    "capacity": 16,
+    "occupancy_enabled": true
   }
 ]
