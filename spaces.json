@@ -1,3 +1,4 @@
+
 [
   {
     "id": "library",
@@ -11,8 +12,8 @@
     "occupancy_enabled": true
   },
   {
-    "id": "second_spot",
-    "name": "аппартаменты кордесников",
+    "id": "second-spot",
+    "name": "Апартаменты кордесников",
     "sensor_location": "second_room",
     "description": "Пространство для учёбы и работы.",
     "photo": "assets/space-0.jpg",
